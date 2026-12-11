@@ -1,5 +1,4 @@
 # name	repo	path (generated nightly by skills-hub/export_public.py, do not edit)
-agent-browser	https://github.com/vercel-labs/agent-browser.git	skills/agent-browser
 agent-desktop	https://github.com/vercel-labs/agent-desktop.git	skills/agent-desktop
 ai-seo	https://github.com/coreyhaines31/marketingskills.git	skills/ai-seo
 aiseotracker	https://github.com/Illyism/seo-skills.git	seo/aiseotracker
@@ -36,7 +35,6 @@ how	https://github.com/cursor/plugins.git	harness/pstack/claude-code/skills/how
 hyperframes	https://github.com/heygen-com/hyperframes.git	skills/hyperframes
 hyperframes-cli	https://github.com/heygen-com/hyperframes.git	skills/hyperframes-cli
 impeccable	https://github.com/pbakaus/impeccable.git	.agents/skills/impeccable
-interface-design	https://github.com/dammyjay93/interface-design.git	.claude/skills/interface-design
 linkdr	https://github.com/Illyism/seo-skills.git	seo/linkdr
 maintain-verification-skill	https://github.com/cursor/plugins.git	harness/pstack/claude-code/skills/maintain-verification-skill
 make-interfaces-feel-better	https://github.com/jakubkrehel/make-interfaces-feel-better.git	skills/make-interfaces-feel-better
