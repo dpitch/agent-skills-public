@@ -12,8 +12,6 @@ better-layout	https://github.com/jakubkrehel/skills.git	skills/better-layout
 better-typography	https://github.com/jakubkrehel/skills.git	skills/better-typography
 better-ui	https://github.com/jakubkrehel/skills.git	skills/better-ui
 better-writing	https://github.com/jakubkrehel/skills.git	skills/better-writing
-blitz-seo	https://github.com/Illyism/seo-skills.git	seo/blitz-seo
-block-ai-scrapers	https://github.com/Illyism/seo-skills.git	seo/block-ai-scrapers
 break-ui	https://github.com/emilkowalski/skills.git	skills/break-ui
 choreograph	https://github.com/emilkowalski/skills.git	skills/choreograph
 cinetic	https://github.com/Leonxlnx/cinetic.git	skills/cinetic
@@ -39,11 +37,9 @@ review-animations	https://github.com/emilkowalski/skills.git	skills/review-anima
 schema	https://github.com/coreyhaines31/marketingskills.git	skills/schema
 seo-audit	https://github.com/coreyhaines31/marketingskills.git	skills/seo-audit
 seo-autopilot	https://github.com/Illyism/seo-skills.git	seo/seo-autopilot
-seo-title-optimization	https://github.com/Illyism/seo-skills.git	seo/seo-title-optimization
 technical-writing	https://github.com/cursor/plugins.git	harness/pstack/claude-code/skills/technical-writing
 transitions-dev	https://github.com/Jakubantalik/transitions.dev.git	skills/transitions-dev
 typescript-best-practices	https://github.com/cursor/plugins.git	harness/pstack/claude-code/skills/typescript-best-practices
-vercel-react-best-practices	https://github.com/vercel-labs/agent-skills.git	skills/react-best-practices
 web-design-guidelines	https://github.com/vercel-labs/agent-skills.git	skills/web-design-guidelines
 write-swift	https://github.com/emilkowalski/skills.git	skills/write-swift
 writing-for-agents	https://github.com/mattpocock/skills.git	skills/productivity/writing-for-agents
