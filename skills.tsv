@@ -2,8 +2,6 @@
 agent-desktop	https://github.com/vercel-labs/agent-desktop.git	skills/agent-desktop
 ai-seo	https://github.com/coreyhaines31/marketingskills.git	skills/ai-seo
 aiseotracker	https://github.com/Illyism/seo-skills.git	seo/aiseotracker
-animate	https://github.com/emilkowalski/skills.git	skills/animate
-animation-performance	https://github.com/emilkowalski/skills.git	skills/animation-performance
 apple-design	https://github.com/emilkowalski/skills.git	skills/apple-design
 better-accessibility	https://github.com/jakubkrehel/skills.git	skills/better-accessibility
 better-colors	https://github.com/jakubkrehel/skills.git	skills/better-colors
@@ -33,7 +31,6 @@ mobile-native	https://github.com/emilkowalski/skills.git	skills/mobile-native
 pricing	https://github.com/coreyhaines31/marketingskills.git	skills/pricing
 programmatic-seo	https://github.com/coreyhaines31/marketingskills.git	skills/programmatic-seo
 research	https://github.com/mattpocock/skills.git	skills/engineering/research
-review-animations	https://github.com/emilkowalski/skills.git	skills/review-animations
 schema	https://github.com/coreyhaines31/marketingskills.git	skills/schema
 seo-audit	https://github.com/coreyhaines31/marketingskills.git	skills/seo-audit
 seo-autopilot	https://github.com/Illyism/seo-skills.git	seo/seo-autopilot
